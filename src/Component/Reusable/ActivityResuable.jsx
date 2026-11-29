@@ -55,7 +55,7 @@ const navigate = useNavigate();
               {/* Image Container */}
               <div className="relative h-56 overflow-hidden">
                 <img
-                  src={data?.image}
+                  src={data?.image || ``}
                   alt={data?.title}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 />

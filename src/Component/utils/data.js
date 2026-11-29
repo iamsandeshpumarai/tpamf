@@ -5,7 +5,7 @@ export const allNews =  {
 
   date: "2080 shrawan 19", // Add the verified event date when available.
 
-  image: "../../../pic/epg/coverimage.jpeg",
+  image: "/pic/epg/coverimage.jpeg",
 location:`Patan Secondary School, Lalitpur`,
     
 news: [
@@ -315,10 +315,10 @@ books	in	the	panel.	`,
 
   gallery: [
 
-    "../../../pic/epg/2.png",
-    "../../../pic/epg/1.png",
-    "../../../pic/epg/3.png",
-    "../../../pic/epg/4.png",
+    "/pic/epg/2.png",
+    "/pic/epg/1.png",
+    "/pic/epg/3.png",
+    "/pic/epg/4.png",
     
   ]
 },
@@ -327,7 +327,7 @@ books	in	the	panel.	`,
 
   date: "Mangsir 13 , 2081  ", // Add the verified event date when available.
 location :"Yalamaya Kendra , Lalitpur",
-  image: "../../../pic/chinareport/coverimage.jpeg",
+  image: "/pic/chinareport/coverimage.jpeg",
 
     
 news: [
@@ -945,7 +945,7 @@ remarks for the program, bringing the event to a close.`
       title:`Report of the Book Discussion Program on Rewanta Kumari Acharya Memorial Day`,
       date:`17 Shrawan, 2081 `,
       location:`Yelamaya Kendra,Patan Lalitpur`,
-      image:`../../../pic/bookreport/coverphoto.jpeg`,
+      image:`/pic/bookreport/coverphoto.jpeg`,
       news:[
         {
           title:`About the Program`,
@@ -1068,10 +1068,10 @@ In conclusion of her discussion she addressed what Nischal Pandey said where Dr.
 
       ],
       gallery:[
-         "../../../pic/bookreport/1.jpg",
-         "../../../pic/bookreport/2.jpg",
-         "../../../pic/bookreport/3.jpg",
-         "../../../pic/bookreport/4.jpg",
+         "/pic/bookreport/1.jpg",
+         "/pic/bookreport/2.jpg",
+         "/pic/bookreport/3.jpg",
+         "/pic/bookreport/4.jpg",
       ]
 
     },
@@ -1080,7 +1080,7 @@ In conclusion of her discussion she addressed what Nischal Pandey said where Dr.
       title:`Report of the Book Discussion Program on Rewanta Kumari Acharya Memorial Day`,
       date:`17 Shrawan, 2081 `,
       location:`Yelamaya Kendra,Patan Lalitpur`,
-            image:`../../../pic/bookreport/1.jpg`,
+            image:`/pic/bookreport/1.jpg`,
       news:[
         {
           title:`About the Program`
@@ -1094,7 +1094,7 @@ In conclusion of her discussion she addressed what Nischal Pandey said where Dr.
       title:`Report of the Book Discussion Program on Rewanta Kumari Acharya Memorial Day`,
       date:`17 Shrawan, 2081 `,
       place:`Yelamaya Kendra,Patan Lalitpur`,
-            image:`../../../pic/bookreport/1.jpg`,
+            image:`/pic/bookreport/1.jpg`,
       news:[
         {
           title:`About the Program`
@@ -1119,7 +1119,7 @@ title:"Child Soldiers of Nepal: International Recognition, Peace Process and Jud
 date:"Shrawan 2080 B.S",
 location:"Yalamaya Kendra, Lalitpur",
 type:"currentaffairs",
-image:"../../../pic/childsoldier/coverphoto.jpeg",
+image:"/pic/childsoldier/coverphoto.jpeg",
 news:[
     {
       title:`Panel of speakers: `
@@ -1205,14 +1205,14 @@ news:[
     `After that the chairperson of Tanka Prasad Acharya Memorial Foundation distributed the book written about Tanaka Prasad Acharya by James F. Fisher.`
 ],
 gallery:[
-" ../../../pic/childsoldier/1.jpg",
-"../../../pic/childsoldier/2.jpg",
-"../../../pic/childsoldier/3.jpg",
-"../../../pic/childsoldier/4.jpg",
-"../../../pic/childsoldier/5.jpg",
-"../../../pic/childsoldier/6.jpg",
-"../../../pic/childsoldier/7.jpg",
-"../../../pic/childsoldier/8.jpg",
+"/pic/childsoldier/1.jpg",
+"/pic/childsoldier/2.jpg",
+"/pic/childsoldier/3.jpg",
+"/pic/childsoldier/4.jpg",
+"/pic/childsoldier/5.jpg",
+"/pic/childsoldier/6.jpg",
+"/pic/childsoldier/7.jpg",
+"/pic/childsoldier/8.jpg",
 
 ]
 },{
@@ -1220,7 +1220,7 @@ gallery:[
     date:"27 Chaitra, 2079 (10 April 2023)",
     location:`Patan High School seminar hall, Patan Dhoka, Lalitpur`,
     type:"currentaffairs",
-    image:"../../../pic/multidemo/coverimage.jpeg",
+    image:"/pic/multidemo/coverimage.jpeg",
     news:[{
       title:`Background`,
       data:`Tanka Prasad Memorial Foundation has been organizing programs which leads to discourse of the status of political and social reforms in the country. This particular program was held on 27 Chaitra, 2079 (10 April 2023). The aim of the program is to come up with a healthy and mind provoking discussion on the mechanism of the state and the challenges of multiparty democracy. The program consisted of experts in political and judicial field. The program was inaugurated and the guests were welcomed by the founder of Tanka Prasad Foundation, Mr. Sushil Pyakurel. `
@@ -1315,15 +1315,15 @@ gallery:[
       `Regarding the program she told this type of program should be conducted time to time. She then told that federalism is also very important factor in context of Nepal and other programs should be conducted regarding different issues mainly focusing on environment also she told in this way the program came to a conclusion.`
    ],
    gallery:[
-"../../../pic/multidemo/1.jpg",
-"../../../pic/multidemo/2.jpg",
-"../../../pic/multidemo/3.jpg",
-"../../../pic/multidemo/4.jpg",
-"../../../pic/multidemo/5.jpg",
-"../../../pic/multidemo/6.jpg",
-"../../../pic/multidemo/7.jpg",
-"../../../pic/multidemo/8.jpg",
-"../../../pic/multidemo/9.jpg",
+"/pic/multidemo/1.jpg",
+"/pic/multidemo/2.jpg",
+"/pic/multidemo/3.jpg",
+"/pic/multidemo/4.jpg",
+"/pic/multidemo/5.jpg",
+"/pic/multidemo/6.jpg",
+"/pic/multidemo/7.jpg",
+"/pic/multidemo/8.jpg",
+"/pic/multidemo/9.jpg",
 
 ]
 },
