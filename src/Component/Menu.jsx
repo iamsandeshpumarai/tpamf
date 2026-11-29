@@ -46,7 +46,7 @@ const Menu = () => {
       label: "Activities", 
       submenu: [
         { label: "Regular Program", href: "/activity" },
-        { label: "Schoolarship", href: "/activity/scholarship-and-infrastructure" },
+        // { label: "Schoolarship", href: "/activity/scholarship-and-infrastructure" },
         { label: "Current Social Issue", href: "/activity/contemporary-discussions" },
       ]
     },
