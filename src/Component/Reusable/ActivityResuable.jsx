@@ -2,8 +2,8 @@ import React from 'react'
 import { useNavigate } from 'react-router-dom'
 import { motion } from 'framer-motion';
 import { Calendar, ArrowRight, Newspaper } from 'lucide-react';
+
 const ActivityResuable = ({data,title}) => {
- 
 const navigate = useNavigate();
   const DailyActivities = data || [];
 
