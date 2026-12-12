@@ -29,12 +29,12 @@ const FooterInfoBar = () => {
       <div className="border-t border-b border-[#e5eef7]">
         
         {/* Container and Row (no-gutters means mx-0 on the row) */}
-        <div className="flex flex-wrap mx-0">
+        <div className="grid md:grid-cols-3">
           
           {contactInfo.map((item, index) => (
             <div 
               key={item.id} 
-              className={`flex-1 min-w-[300px] md:w-1/3 py-3 px-2 text-center transition-all duration-300 
+              className={`min-w-0 py-3 px-2 text-center transition-all duration-300
                 ${index !== contactInfo.length - 1 ? 'border-b md:border-b-0 md:border-r border-[#e5eef7]' : ''}`}
             >
               {/* featured-box */}

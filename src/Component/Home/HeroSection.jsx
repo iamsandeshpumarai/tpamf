@@ -56,7 +56,7 @@ const HeroSlider = () => {
   };
 
   return (
-    <div className="relative w-full h-[50vh] md:h-[80vh] lg:h-[650px] overflow-hidden bg-gray-900 font-['Poppins',_sans-serif]">
+    <div className="relative w-full min-h-[50vh] overflow-hidden bg-gray-900 font-['Poppins',_sans-serif]">
       
       {/* 1. TOP LOADING PROGRESS LINE */}
       <motion.div
@@ -74,7 +74,7 @@ const HeroSlider = () => {
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.8 }}
-          className="relative w-full h-full"
+          className="relative w-full"
         >
           {/* Main Background Image */}
           <div 
@@ -85,7 +85,7 @@ const HeroSlider = () => {
           </div>
 
           {/* Content Layer */}
-          <div className="relative h-full max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-center lg:justify-start">
+          <div className="relative min-h-[50vh] md:min-h-[80vh] lg:min-h-[650px] max-w-7xl mx-auto px-5 md:px-24 py-12 flex items-center justify-center lg:justify-start">
             <div className={`w-full flex flex-col 
               ${slides[current].align === 'right-ish' ? 'lg:items-end lg:text-right lg:ml-auto lg:max-w-3xl' : 'items-start text-left'}`}>
               
@@ -95,7 +95,7 @@ const HeroSlider = () => {
                   <motion.p variants={wordVars} className="text-[#273a83] font-bold tracking-widest text-sm md:text-lg mb-4 text-left">
                     {slides[current].subtitle}
                   </motion.p>
-                  <motion.h1 className="text-left text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-tight">
+                  <motion.h1 className="text-left text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-tight">
                     {slides[current].title.split(" ").map((word, i) => (
                       <motion.span key={i} variants={wordVars} className="inline-block mr-3 ">{word}</motion.span>
                     ))}
@@ -122,7 +122,7 @@ const HeroSlider = () => {
                     initial={{ y: 40, opacity: 0 }}
                     animate={{ y: 0, opacity: 1 }}
                     transition={{ delay: 0.4 }}
-                    className="text-left text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-tight"
+                    className="text-left text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-tight"
                   >
                     {slides[current].title} <br />
                     <p className="text-[#273a83] m-2 ">{slides[current].highlight}</p>

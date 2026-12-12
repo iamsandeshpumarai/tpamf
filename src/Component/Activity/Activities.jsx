@@ -185,7 +185,7 @@ const Activities = () => {
                   <div className="flex items-center gap-2 text-gray-500">
                     <Calendar size={18} className="text-blue-600" />
 
-                    <span className="text-sm font-semibold">
+                    <span lang="ne" translate="no" className="text-sm font-semibold">
                       {selectedNews.date}
                     </span>
                   </div>
@@ -391,7 +391,7 @@ const Activities = () => {
                       </h4>
 
                       {item.date && (
-                        <span className="text-[10px] text-gray-400 mt-1 flex items-center gap-1">
+                        <span lang="ne" translate="no" className="text-[10px] text-gray-400 mt-1 flex items-center gap-1">
                           <Calendar size={10} />
                           {item.date}
                         </span>

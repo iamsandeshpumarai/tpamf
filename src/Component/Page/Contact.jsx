@@ -50,7 +50,7 @@ const ContactPage = () => {
                 </div>
                 <div>
                   <h4 className="font-bold text-gray-900 text-lg">सम्पर्क नम्बर :</h4>
-                  <p className="text-gray-600">+९७७ ०१ ५४२२६७९</p>
+                  <p className="text-gray-600" >+९७७ ०१ ५४२२६७९</p>
                 </div>
               </div>
 

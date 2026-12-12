@@ -88,7 +88,7 @@ const Timeline = () => {
               {/* Text Side */}
               <div className="w-full md:w-5/12">
                 <div className={`bg-black/40 backdrop-blur-md p-8 rounded-2xl border border-white/10 shadow-2xl ${isEven ? 'md:text-right' : 'md:text-left'}`}>
-                  <span className="text-yellow-500 font-bold text-3xl mb-2 block">{item.date}</span>
+                  <span lang="ne" translate="no" className="text-yellow-500 font-bold text-3xl mb-2 block">{item.date}</span>
                   <h3 className="text-white text-xl font-bold mb-3 leading-tight">{item.event}</h3>
                   <p className="text-gray-300 text-sm md:text-base leading-relaxed">
                     {item.Desc}

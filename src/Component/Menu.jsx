@@ -77,11 +77,11 @@ const Menu = () => {
   return (
     <nav className="bg-white border-b border-gray-200 sticky top-0 z-[100] font-['Poppins',_sans-serif]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-[9vh]">
+        <div className="flex justify-between items-center h-16">
           
           {/* 1. Mobile Toggle (Hamburger) */}
           <div className="flex lg:hidden items-center">
-            <button onClick={() => setIsOpen(!isOpen)} className="text-[#193283] p-2">
+            <button aria-label="Toggle navigation" aria-expanded={isOpen} aria-controls="mobile-navigation" onClick={() => setIsOpen(!isOpen)} className="text-[#193283] p-2">
               <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 {isOpen ? <path d="M6 18L18 6M6 6l12 12" strokeWidth="2" /> : <path d="M4 6h16M4 12h16M4 18h16" strokeWidth="2" />}
               </svg>
@@ -130,7 +130,7 @@ const Menu = () => {
 
           {/* 3. Right Side: Contact Button */}
           <div className="flex-shrink-0">
-            <Link to="/contact" className="text-black border border-black hover:text-white px-6 py-2.5 font-bold hover:bg-black transition-all duration-500 shadow-md active:scale-95 inline-block">
+            <Link onClick={() => setIsOpen(false)} to="/contact" className="text-black border border-black hover:text-white px-6 py-2.5 font-bold hover:bg-black transition-all duration-500 shadow-md active:scale-95 inline-block">
               Contact
             </Link>
           </div>
@@ -139,45 +139,36 @@ const Menu = () => {
       </div>
 
       {/* 4. Mobile Menu Drawer (Accordion Style) */}
-      <div className={`lg:hidden bg-white border-t transition-all duration-500 ease-in-out overflow-hidden ${isOpen ? 'max-h-[1000px] opacity-100' : 'max-h-0 opacity-0'}`}>
-        <div className="px-6 py-4 space-y-4">
-          {NAV_DATA.map((item, idx) => (
-            <div key={idx} className="border-b border-gray-50 pb-2">
-              <div 
-                className="flex justify-between items-center py-2 cursor-pointer"
-                onClick={() => item.submenu ? toggleMobileSubmenu(idx) : null}
-              >
-                <Link
-                  to={item.submenu ? "#" : item.href} 
-                  className="text-lg font-bold text-[#193283]"
-                  onClick={(e) => item.submenu && e.preventDefault()}
+      {isOpen && (
+        <div id="mobile-navigation" className="lg:hidden bg-white border-t max-h-[calc(100dvh-4rem)] overflow-y-auto">
+          <div className="px-6 py-2">
+            {NAV_DATA.map((item, idx) => (
+              <div key={item.label} className="border-b border-gray-100">
+                <button
+                  type="button"
+                  aria-expanded={openMobileSubmenu === idx}
+                  onClick={() => toggleMobileSubmenu(idx)}
+                  className="flex w-full items-center justify-between py-3 text-left text-lg font-bold text-[#193283]"
                 >
                   {item.label}
-                </Link>
-                {item.submenu && (
-                  <svg 
-                    className={`w-5 h-5 transition-transform duration-300 ${openMobileSubmenu === idx ? 'rotate-180' : ''}`} 
-                    fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                  >
-                    <path d="M19 9l-7 7-7-7" strokeWidth="2" />
-                  </svg>
+                  <span aria-hidden="true">{openMobileSubmenu === idx ? '−' : '+'}</span>
+                </button>
+                {openMobileSubmenu === idx && (
+                  <ul className="pl-4">
+                    {item.submenu.map((sub) => (
+                      <li key={sub.href}>
+                        <Link to={sub.href} onClick={() => setIsOpen(false)} className="block py-3 text-sm font-medium text-gray-700">
+                          {sub.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
                 )}
               </div>
-              
-              {/* Mobile Submenu Accordion */}
-              {item.submenu && (
-                <div className={`pl-4 flex flex-col space-y-3 transition-all duration-300 overflow-hidden ${openMobileSubmenu === idx ? 'max-h-96 py-2' : 'max-h-0'}`}>
-                  {item.submenu.map((sub, sIdx) => (
-                    <a key={sIdx} href={sub.href} className="text-gray-500 text-sm font-medium hover:text-black flex items-center">
-                      <span className="mr-2 opacity-60">-</span> {sub.label}
-                    </a>
-                  ))}
-                </div>
-              )}
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
-      </div>
+      )}
     </nav>
   );
 };

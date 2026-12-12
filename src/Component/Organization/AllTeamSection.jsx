@@ -17,16 +17,16 @@ const AllTeamSection = () => {
       data: [
         { id: 1, name: "Mr Sushil Pyakurel", image: "https://tp-acharya.terracecafe.com.np/upload/images/teams/1708495153Mr%20Sushil%20Pyakurel.jpg", phone: "9851068081", email: "sushil.pyakurel@gmail.com" },
         { id: 2, name: "Ms Shanta Manabi", image: "https://tp-acharya.terracecafe.com.np/upload/images/teams/1708495286Shanta%20manabi%20photo.jpg", phone: "9851200115", email: "tpamf93@gmail.com" },
-        { id: 3, name: "Dr kundan Aryal", image: "https://tp-acharya.terracecafe.com.np/upload/images/teams/1708495359Dr%20kundan%20Aryal.jpg", phone: "9851000811", email: "kalamchi@gmail.com" },
+        { id: 3, name: "Mr Som Niroula", image: "../../../public/pic/boardmember/somniroula.jpeg", phone: "", email: "" },
         { id: 4, name: "Mr Yagya Raj Thapa", image: "https://tp-acharya.terracecafe.com.np/upload/images/teams/1708495445CROPPED-DV_Photo_Yagya.jpg", phone: "9851010587", email: "yagyathapa@gmail.com" },
         { id: 5, name: "Mr Netra Bhadur Thapa", image: "https://tp-acharya.terracecafe.com.np/upload/images/teams/1708495676netra%20bahadur.jpg", phone: "9851083541", email: "napthapa@gmail.com" },
         { id: 6, name: "Dr. Shova Pokhrel", image: "https://tp-acharya.terracecafe.com.np/upload/images/teams/1708495851shova.jpg", phone: "9841662778", email: "shobhapokharel21@gmail.com" },
-        { id: 7, name: "Mr. Baburam Acharya", image: "https://tp-acharya.terracecafe.com.np/upload/images/teams/1708495925baburam%20Acharya.jpg", phone: "9851027283", email: "acharya.baburam@gmail.com" },
-        { id: 8, name: "Ms Shanti Basnet Adhikari", image: "https://tp-acharya.terracecafe.com.np/upload/images/teams/1708495987Shanti%20Adhikari%20-%20Photo.jpg", phone: "9851063596", email: "shantiadk@gmail.com" },
+        { id: 7, name: "Mr. Kedar Poudyal", image: "../../../public/pic/boardmember/kedapoudyal.jpeg", phone: "", email: "" },
+        { id: 8, name: "Ms Meena Adhikari", image: "../../../public/pic/boardmember/meenaadhikari.jpeg", phone: "", email: "" },
         { id: 9, name: "Mr Basudev Dahal", image: "https://tp-acharya.terracecafe.com.np/upload/images/teams/1708496095Basudev%20Dahal.jpg", phone: "9843212336", email: "bdahal@gmail.com" },
         { id: 10, name: "Mr. Baijanath Chaudhary", image: "https://tp-acharya.terracecafe.com.np/upload/images/teams/1708496749Screenshot_20211112-152044_Facebook%20(1).jpg", phone: "9857080000", email: "" },
         { id: 11, name: "Mr Birbhadra Acharya", image: "http://tp-acharya.terracecafe.com.np/upload/images/teams/1708496846Birbhadra%20Acharya.jpg", phone: "9843328628", email: "birbhadra011@gmail.com" },
-        { id: 12, name: "Govinda Prasad Dulal", image: "https://tp-acharya.terracecafe.com.np/upload/images/teams/1708496961govinda.jpg", phone: "9851009048", email: "govindadulal1977@gmail.com" },
+        { id: 12, name: "Mr Narayan Dahal", image: "../../../public/pic/boardmember/narayandahal.jpeg", phone: "", email: "" },
       ]
     }
   };
@@ -59,9 +59,18 @@ const AllTeamSection = () => {
       <div className="p-5 text-center">
         <h3 className="text-xl font-bold text-[#0B0C26] mb-3">{member.name}</h3>
         <div className="flex flex-col gap-2 items-center text-sm">
-          <a href={`tel:${member.phone}`} className="flex items-center gap-2 text-blue-600 hover:underline">
-            <Phone size={16} /> {member.phone}
-          </a>
+          { member.phone ? 
+
+            (<a href={`tel:${member.phone}`} className="flex items-center gap-2 text-blue-600 hover:underline">
+          <Phone size={16} /> {member.phone}
+          </a>):
+(
+            <span className="flex items-center gap-2 text-gray-400 italic">
+              <Phone size={16} /> Phone Number not available
+            </span>
+          )
+
+          }
           {member.email ? (
             <a href={`mailto:${member.email}`} className="flex items-center gap-2 text-blue-600 hover:underline">
               <Mail size={16} /> {member.email}

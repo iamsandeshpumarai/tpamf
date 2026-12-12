@@ -3,7 +3,7 @@ export const allNews =  {
 {
   title: "Diplomatic	Relation	with	Neighbouring Country and the E.P.G Report",
 
-  date: "2080 shrawan 19", // Add the verified event date when available.
+  date: "१९ साउन २०८०", // Add the verified event date when available.
 
   image: "/pic/epg/coverimage.jpeg",
 location:`Patan Secondary School, Lalitpur`,
@@ -325,7 +325,7 @@ books	in	the	panel.	`,
 {
   title: "Report on Discussion program Nepal China Relation and The BRI Project",
 
-  date: "Mangsir 13 , 2081  ", // Add the verified event date when available.
+  date: "१३ मंसिर २०८१", // Add the verified event date when available.
 location :"Yalamaya Kendra , Lalitpur",
   image: "/pic/chinareport/coverimage.jpeg",
 
@@ -943,7 +943,7 @@ remarks for the program, bringing the event to a close.`
 ,
 {
       title:`Report of the Book Discussion Program on Rewanta Kumari Acharya Memorial Day`,
-      date:`17 Shrawan, 2081 `,
+      date:`१७ साउन २०८१`,
       location:`Yelamaya Kendra,Patan Lalitpur`,
       image:`/pic/bookreport/coverphoto.jpeg`,
       news:[
@@ -1078,7 +1078,7 @@ In conclusion of her discussion she addressed what Nischal Pandey said where Dr.
 
 {
       title:`Report of the Book Discussion Program on Rewanta Kumari Acharya Memorial Day`,
-      date:`17 Shrawan, 2081 `,
+      date:`१७ साउन २०८१`,
       location:`Yelamaya Kendra,Patan Lalitpur`,
             image:`/pic/bookreport/1.jpg`,
       news:[
@@ -1092,7 +1092,7 @@ In conclusion of her discussion she addressed what Nischal Pandey said where Dr.
 ,
 {
       title:`Report of the Book Discussion Program on Rewanta Kumari Acharya Memorial Day`,
-      date:`17 Shrawan, 2081 `,
+      date:`१७ साउन २०८१`,
       place:`Yelamaya Kendra,Patan Lalitpur`,
             image:`/pic/bookreport/1.jpg`,
       news:[
@@ -1116,7 +1116,7 @@ In conclusion of her discussion she addressed what Nischal Pandey said where Dr.
 
 currentAffairs:[{
 title:"Child Soldiers of Nepal: International Recognition, Peace Process and Judicial Initiatives",
-date:"Shrawan 2080 B.S",
+date:"साउन २०८० वि.सं.",
 location:"Yalamaya Kendra, Lalitpur",
 type:"currentaffairs",
 image:"/pic/childsoldier/coverphoto.jpeg",
@@ -1217,13 +1217,13 @@ gallery:[
 ]
 },{
     title:"State Mechanism and the Challenges in Multiparty Democracy",
-    date:"27 Chaitra, 2079 (10 April 2023)",
+    date:"२७ चैत २०७९ (10 April 2023)",
     location:`Patan High School seminar hall, Patan Dhoka, Lalitpur`,
     type:"currentaffairs",
     image:"/pic/multidemo/coverimage.jpeg",
     news:[{
       title:`Background`,
-      data:`Tanka Prasad Memorial Foundation has been organizing programs which leads to discourse of the status of political and social reforms in the country. This particular program was held on 27 Chaitra, 2079 (10 April 2023). The aim of the program is to come up with a healthy and mind provoking discussion on the mechanism of the state and the challenges of multiparty democracy. The program consisted of experts in political and judicial field. The program was inaugurated and the guests were welcomed by the founder of Tanka Prasad Foundation, Mr. Sushil Pyakurel. `
+      data:`Tanka Prasad Memorial Foundation has been organizing programs which leads to discourse of the status of political and social reforms in the country. This particular program was held on २७ चैत २०७९ (10 April 2023). The aim of the program is to come up with a healthy and mind provoking discussion on the mechanism of the state and the challenges of multiparty democracy. The program consisted of experts in political and judicial field. The program was inaugurated and the guests were welcomed by the founder of Tanka Prasad Foundation, Mr. Sushil Pyakurel. `
     },
     `The panel present in the program are:`,
     `1.	Honourable Kalyan Shrestha, Former Chief Justice of Supreme Court`,
@@ -1331,7 +1331,7 @@ gallery:[
 
 {
 title:"Report of the program on Human Trafficking and Fake Refugees",
-    date:"15 May 2023 (1 Jestha 2080 BS)",
+    date:"१ जेठ २०८० (15 May 2023)",
     location:`Patan High School, Patan Dhoka, Lalitpur`,
     type:"currentaffairs",
     image:"",

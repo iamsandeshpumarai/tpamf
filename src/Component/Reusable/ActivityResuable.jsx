@@ -68,10 +68,10 @@ const navigate = useNavigate();
 
               {/* Content Container */}
               <div className="p-6 flex flex-col flex-grow">
-                <div className="flex items-center gap-2 text-blue-600 mb-3">
+                {data.date && <div className="flex items-center gap-2 text-blue-600 mb-3">
                   <Calendar size={16} />
-                  <span className="text-sm font-medium">{data?.date}</span>
-                </div>
+                  <span lang="ne" translate="no" className="text-sm font-medium">{data.date}</span>
+                </div>}
                 
                 <h2 className="text-xl font-bold text-gray-800 leading-snug group-hover:text-blue-700 transition-colors line-clamp-3">
                   {data?.title}

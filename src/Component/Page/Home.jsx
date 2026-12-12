@@ -164,6 +164,8 @@ const styles = {
   image: {
     width: '100%',
     height: 'auto',
+    maxHeight: 'calc(100dvh - 3rem)',
+    objectFit: 'contain',
     display: 'block',
     borderRadius: '12px',
   },

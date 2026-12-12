@@ -7,11 +7,11 @@ const Header = () => {
     const navigate =  useNavigate()
     return (
         <>
-        <header className='w-full h-[16vh] flex flex-row justify-evenly items-center px-4'>
+        <header className='w-full py-4 flex flex-row justify-evenly items-center px-4'>
             
             {/* 1. Logo */}
             <div onClick={()=>{navigate('/')}} className='cursor-pointer md:flex-shrink-0 md:block hidden'>
-                <img src={imageLogo} className='w-28 h-auto' alt="Logo" />
+                <img src={imageLogo} className='w-24 lg:w-28 h-auto' alt="Logo" />
             </div>
 
             {/* 2. Headline - Added whitespace-nowrap to prevent text jumping to next line */}

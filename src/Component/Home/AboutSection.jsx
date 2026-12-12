@@ -11,7 +11,7 @@ const AboutSection = () => {
   };
 
   return (
-    <section className="py-12 md:py-24 bg-white overflow-hidden font-['Poppins',_sans-serif]">
+    <section className="py-12 md:py-24 bg-white overflow-hidden ">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Using items-stretch ensures that the left and right columns stay equal in height if the text grows */}
         <div className="flex flex-col lg:flex-row gap-12 lg:items-stretch">
@@ -21,7 +21,7 @@ const AboutSection = () => {
             {/* BIGGER DATE BADGE */}
             <div className="mb-6">
               <span className="inline-block bg-[#273a83] text-white px-6 py-3 rounded-sm text-base md:text-lg font-bold tracking-wider shadow-lg">
-                {aboutData.date}
+                <span lang="ne" translate="no">{aboutData.date}</span>
               </span>
             </div>
             

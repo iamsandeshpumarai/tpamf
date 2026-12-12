@@ -1,5 +1,4 @@
 import React from 'react'
-import BasicIntro from '../Reusable/BasicIntro'
 import IntroductionPage from '../Introductionpage'
 
 const Introduction = () => {
