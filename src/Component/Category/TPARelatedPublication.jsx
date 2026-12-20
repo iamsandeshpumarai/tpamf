@@ -12,7 +12,7 @@ const TPARelatedPublication = () => {
             },
             {
                 img:"https://tp-acharya.terracecafe.com.np/upload/images/publications/17121238177%20Acharyasita%20Kehi%20Kshyan.jpg",
-                bookname:"अचार्यसिता केहि क्षेन",
+                bookname:"आचार्यसित केही क्षण",
                 link:"#"
             },
             {

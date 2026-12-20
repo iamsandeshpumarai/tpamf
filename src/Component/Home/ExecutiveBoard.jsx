@@ -100,7 +100,7 @@ const ExecutiveBoard = () => {
           <div>
             <h5 className="text-[#273a83] font-bold uppercase tracking-[0.2em] text-xs mb-2 flex items-center">
               <span className="w-8 h-[2px] bg-[#273a83] mr-3"></span>
-              Current Board (2078-2082)
+              Current Board (2082-2086)
             </h5>
             <h2 className="text-3xl md:text-4xl font-extrabold text-[#1a202c]">
               कार्यसमिति

@@ -15,12 +15,12 @@ const FoundationFooter = () => {
       icon: <GraduationCap className="w-6 h-6 text-emerald-600" />,
       href: "/company/workshop-and-seminar",
     },
-    {
-      title: "Professional Rostrum",
-      description: "Access our dedicated platform for professional standards and discourse.",
-      icon: <Gavel className="w-6 h-6 text-amber-600" />,
-      href: "/company/Professional-rostrum",
-    },
+    // {
+    //   title: "Professional Rostrum",
+    //   description: "Access our dedicated platform for professional standards and discourse.",
+    //   icon: <Gavel className="w-6 h-6 text-amber-600" />,
+    //   href: "/company/Professional-rostrum",
+    // },
     {
       title: "Board & Advisory Panel",
       description: "Meet the experts and leaders shaping our strategic vision.",
@@ -34,7 +34,7 @@ const FoundationFooter = () => {
       <div className="max-w-6xl mx-auto">
         <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center">Foundation Resources</h2>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-center">
           {links.map((item, index) => (
             <Link 
               key={index}

@@ -9,7 +9,7 @@ const CompanyOutlet = () => {
   const navLinks = [
     { name: 'Organizational Profile', id: 'profile', path: '/company', icon: Info },
     { name: 'Workshop and Seminar', id: 'workshops', path: '/company/workshop-and-seminar', icon: Calendar },
-    { name: 'Professional Rostrum', id: 'rostrum', path: '/company/Professional-rostrum', icon: Briefcase },
+    // { name: 'Professional Rostrum', id: 'rostrum', path: '/company/Professional-rostrum', icon: Briefcase },
     { name: 'Board and Advisory Panel Members', id: 'members', path: '/company/current-board-and-advisory-panel-members', icon: Users },
   ];
 

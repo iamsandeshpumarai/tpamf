@@ -45,7 +45,7 @@ const Boardoftrusty = () => {
           <div className="max-w-2xl">
             <h5 className="text-[#273a83] font-bold uppercase tracking-[0.2em] text-sm mb-3 flex items-center">
               <span className="w-10 h-[2px] bg-[#273a83] mr-3"></span>
-              Board of Trusty
+              Board of Directors
             </h5>
             <h2 className="text-4xl md:text-5xl font-extrabold text-[#1a202c] leading-tight">
               संरक्षक

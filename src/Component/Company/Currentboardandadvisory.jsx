@@ -39,7 +39,7 @@ const BoardMembers = () => {
 
   const tabs = [
     { id: 'board', label: 'Current Board (2078-2081)', icon: Users },
-    { id: 'trustees', label: 'Board of Trustees', icon: ShieldCheck },
+    { id: 'trustees', label: 'Board of Directors', icon: ShieldCheck },
     { id: 'advisory', label: 'Advisory Panel', icon: Award },
   ];
 

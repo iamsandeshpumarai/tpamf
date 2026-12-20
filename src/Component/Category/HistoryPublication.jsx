@@ -17,7 +17,7 @@ const HistoryPublication = () => {
             },
             {
                 img:"https://tp-acharya.terracecafe.com.np/upload/images/publications/17121279325%20Nepal%20Tharkaidine%2019%20din.jpg",
-                bookname:"नेपाल थर्कैदिने १९ दिन",
+                bookname:"नेपाल थर्काइदिने १९ दिन",
                 link:"#"
             },
             {

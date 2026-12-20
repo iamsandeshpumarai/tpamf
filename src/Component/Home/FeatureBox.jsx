@@ -20,12 +20,12 @@ const features = [
     icon: <AcademicCapIcon className="w-12 h-12" />,
     link: "/company/workshop-and-seminar"
   },
-  {
-    title: "Professional Rostrum",
-    desc: "A multi-disciplinary pool of experts specializing in Economics, Law, History, and Governance, contributing to evidence-based advocacy.",
-    icon: <BriefcaseIcon className="w-12 h-12" />,
-    link: "/company/Professional-rostrum"
-  },
+  // {
+  //   title: "Professional Rostrum",
+  //   desc: "A multi-disciplinary pool of experts specializing in Economics, Law, History, and Governance, contributing to evidence-based advocacy.",
+  //   icon: <BriefcaseIcon className="w-12 h-12" />,
+  //   link: "/company/Professional-rostrum"
+  // },
   {
     title: "Board and Advisory Panel",
     desc: "Governed by a distinguished assembly of trustees and professionals committed to preserving democratic values and people's rights.",
@@ -49,7 +49,7 @@ const FeaturedBoxes = () => {
         {/* CHANGE 4: Removed -mt-24. 
            The grid now starts exactly where the section begins.
         */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 bg-white shadow-xl rounded-sm overflow-hidden border border-gray-100">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 bg-white shadow-xl rounded-sm overflow-hidden border border-gray-100">
           
           {features.map((item, index) => (
             <div 

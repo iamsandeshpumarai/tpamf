@@ -12,7 +12,7 @@ const FooterInfoBar = () => {
     {
       id: 2,
       title: "सम्पर्क नम्बर",
-      desc: "+९७७०१५४२२६७९",
+      desc: "+977-9860460081",
       icon: <Phone className="text-[#273a83] mb-2" size={24} />,
     },
     {

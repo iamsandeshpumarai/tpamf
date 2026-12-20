@@ -15,7 +15,7 @@ const slides = [
   },
   {
     id: 2,
-    bgImage: Slider2,
+    bgImage: "",
     subtitle: "EMPOWERING THE FUTURE",
     title: "Education for the",
     highlight: "Disadvantaged Groups",
